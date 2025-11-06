@@ -10,6 +10,7 @@ export default function Header({ themeName, setThemeName }) {
       <Select w="200px" value={themeName} onChange={(e) => setThemeName(e.target.value)}>
         <option value="forest">Forest</option>
         <option value="sunrise">Sunrise</option>
+        <option value="ojasamirai">Ojasamirai</option>
       </Select>
       <Spacer />
       <IconButton

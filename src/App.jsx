@@ -12,10 +12,16 @@ function ThemeToggle() {
     <Button
       variant="outline"
       onClick={() =>
-        setThemeName(themeName === "forest" ? "sunrise" : "forest")
+        setThemeName(
+          themeName === "forest" ? "sunrise" : 
+          themeName === "sunrise" ? "ojasamirai" : "forest"
+        )
       }
     >
-      Switch to {themeName === "forest" ? "Sunrise" : "Forest"}
+      Switch to {
+        themeName === "forest" ? "Sunrise" : 
+        themeName === "sunrise" ? "Ojasamirai" : "Forest"
+      }
     </Button>
   );
 }

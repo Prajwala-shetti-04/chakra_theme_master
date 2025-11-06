@@ -1,3 +1,38 @@
+export const ojasamiraiTheme = {
+  colors: {
+    brand: {
+      50: "#E2E8F0",
+      100: "#CBD5E1",
+      200: "#94A3B8",
+      300: "#64748B",
+      400: "#475569",
+      500: "#334155",
+      600: "#1E293B",
+      700: "#1E3A8A",
+      800: "#0F172A",
+      900: "#0A0F1C",
+    },
+    accent: {
+      blue: "#6952d7ff",
+      green: "#10B981",
+      gold: "#FACC15",
+      silver: "#E2E8F0",
+    },
+    variants: {
+      accent: { light: "#6952d7ff", dark: "#4C34D4", textLight: "#FFFFFF", textDark: "#F0F4FF" },
+      important: { light: "#10B981", dark: "#0D9C6B", textLight: "#FFFFFF", textDark: "#F0FFF4" },
+      success: { light: "#10B981", dark: "#0D9C6B", textLight: "#FFFFFF", textDark: "#F0FFF4" },
+      info: { light: "#63B3ED", dark: "#2B6CB0", textLight: "#1A202C", textDark: "#EBF8FF" },
+      warning: { light: "#FACC15", dark: "#D4A90F", textLight: "#1A202C", textDark: "#2D3748" },
+      danger: { light: "#EF4444", dark: "#DC2626", textLight: "#FFFFFF", textDark: "#FEF2F2" },
+      muted: { light: "#F7FAFC", dark: "#2D3748", textLight: "#2D3748", textDark: "#EDF2F7" },
+      neutral: { light: "#E2E8F0", dark: "#1A202C", textLight: "#1A202C", textDark: "#E2E8F0" },
+      outline: { light: "#CBD5E0", dark: "#4A5568", textLight: "#1A202C", textDark: "#EDF2F7" },
+      highlight: { light: "#B2F5EA", dark: "#234E52", textLight: "#1A202C", textDark: "#E6FFFA" },
+    },
+  },
+};
+
 export const forestTheme = {
   colors: {
     brand: {

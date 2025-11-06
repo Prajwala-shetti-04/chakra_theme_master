@@ -1,10 +1,10 @@
 import { extendTheme } from "@chakra-ui/react";
 import typography from "./typography";
-import { forestTheme, sunriseTheme } from "./themeVariants";
+import { forestTheme, sunriseTheme, ojasamiraiTheme } from "./themeVariants";
 import { generateComponentVariants } from "./utils/generateComponentVariants";
 import * as componentStyles from "./components";
 
-const defaultTheme = "forest";
+const defaultTheme = "ojasamiraiTheme";
 const selected = defaultTheme === "sunrise" ? sunriseTheme : forestTheme;
 
 const components = Object.fromEntries(
